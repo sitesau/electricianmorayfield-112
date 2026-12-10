@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1189,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-112",
+  "project": "electrical-repairs-morayfield-how-to-choose-eae7fb0cba8b9d28a0a",
+  "parent_t1_ref": "electricianmorayfield-155",
+  "node_role": "feeder",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrical repairs morayfield how to choose",
+  "intended_url": "https://sites-e470-2.web.app/electrical-repairs-morayfield-how-to-choose-eae7fb0cba8b9d28a0a/",
+  "tier": "T2",
+  "writeback_nonce": "e306fd03a00e3b3b",
+  "links": [
+    {
+      "target_url": "http://electrical-repairs-morayfield-f68a3d5dd005a15443f48f0bf1cceb22b.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "http://electrical-repairs-morayfield-f68a3d5dd005a15443f48f0bf1cceb22b.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
